@@ -57,6 +57,9 @@ implementation/
 * `base`/`platform`/`observability` 구분은 향후 multi-cloud나 hybrid 인프라에도 유연하게 확장 가능.
 * GitOps에서 `path: implementation/infra/eks` 와 같이 명확히 지정하기 쉬움.
 
+
+implementation 디렉토리는 “실제 실행 가능한 형태로 구현된 리소스들이 모인 영역”이라는 뜻이야
+
 ---
 
 ## ✅ 대안 구조 (B안: 환경별 구성 중심)
